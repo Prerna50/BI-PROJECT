@@ -1,2 +1,2 @@
 # BI-PROJECT
-Initial BI dashboard
+Initial BI dashboard.
